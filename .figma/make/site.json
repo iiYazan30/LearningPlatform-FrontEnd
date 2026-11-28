@@ -1,0 +1,10 @@
+{
+  "description": "An AI-assisted learning companion for university students to understand assignments, build study plans, review their work, and confidently defend their reasoning.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
